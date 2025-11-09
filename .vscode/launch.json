@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "preLaunchTask": "build:tsc",
+            "name": "run node.js",
+            "runtimeArgs": [
+                "--require",
+                "ts-node/register"
+            ],
+            "program": "${workspaceFolder}/share/src/index.ts",
+            "cwd": "${workspaceFolder}/share",
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        }
+    ]
+}

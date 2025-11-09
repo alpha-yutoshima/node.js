@@ -1,0 +1,11 @@
+services:
+  myapp:
+    build: 
+      context: ./
+
+    ports:
+      - 4000:3000
+
+volumes:
+  share:
+    driver: local
